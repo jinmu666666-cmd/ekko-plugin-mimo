@@ -1,0 +1,82 @@
+{
+  "id": "mimo-agent",
+  "name": "MIMO Code",
+  "version": "1.2.0",
+  "apiVersion": 1,
+  "description": "Independent Ekko Studio integration for XiaomiMiMo/MiMo-Code: native CLI models, JSON streaming and checkpoint resume. Uses existing local credentials; no balance/quota API.",
+  "server": "./server.mjs",
+  "icon": "./icon.png",
+  "permissions": [
+    "agents"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "ekko",
+    "ekko-studio",
+    "mimo",
+    "mimocode",
+    "xiaomi",
+    "MiMo-Code",
+    "coding-agent",
+    "integration"
+  ],
+  "i18n": {
+    "en": {
+      "name": "MIMO Code",
+      "description": "Run Xiaomi MIMO Code as a Studio agent, with native sessions, models and streaming."
+    },
+    "zh": {
+      "name": "MIMO Code",
+      "description": "把小米 MiMo Code 命令行接入 Studio 智能体，支持原生会话、模型目录与流式输出。"
+    },
+    "zh-TW": {
+      "name": "MIMO Code",
+      "description": "將 MiMo Code 命令列接入 Studio 智慧體，支援原生工作階段、模型目錄與串流輸出。"
+    },
+    "ja": {
+      "name": "MIMO Code",
+      "description": "MiMo Code CLI を Studio エージェントとして実行し、ネイティブセッション・モデル・ストリーミングに対応します。"
+    },
+    "ko": {
+      "name": "MIMO Code",
+      "description": "MiMo Code CLI를 Studio 에이전트로 실행하며 네이티브 세션, 모델, 스트리밍을 지원합니다."
+    },
+    "fr": {
+      "name": "MIMO Code",
+      "description": "Exécutez MiMo Code comme agent Studio, avec sessions natives, modèles et streaming."
+    },
+    "es": {
+      "name": "MIMO Code",
+      "description": "Ejecuta MiMo Code como agente de Studio, con sesiones nativas, modelos y streaming."
+    },
+    "de": {
+      "name": "MIMO Code",
+      "description": "MiMo Code als Studio-Agent mit nativen Sitzungen, Modellen und Streaming ausführen."
+    },
+    "pt": {
+      "name": "MIMO Code",
+      "description": "Execute o MiMo Code como agente do Studio, com sessões nativas, modelos e streaming."
+    },
+    "ru": {
+      "name": "MIMO Code",
+      "description": "Запускайте MiMo Code как агента Studio с собственными сессиями, моделями и потоковой выдачей."
+    },
+    "ar": {
+      "name": "MIMO Code",
+      "description": "شغّل MiMo Code وكيلاً في Studio مع جلسات أصلية ونماذج وبث مباشر."
+    },
+    "tr": {
+      "name": "MIMO Code",
+      "description": "MiMo Code'u Studio ajanı olarak çalıştırın; yerel oturumlar, modeller ve akış desteğiyle."
+    }
+  },
+  "author": {
+    "name": "jinmu666666-cmd",
+    "url": "https://github.com/jinmu666666-cmd"
+  },
+  "repository": "https://github.com/jinmu666666-cmd/ekko-plugin-mimo",
+  "homepage": "https://ekkostudio.xyz",
+  "documentation": "https://github.com/jinmu666666-cmd/ekko-plugin-mimo/blob/main/README.md",
+  "issues": "https://github.com/jinmu666666-cmd/ekko-plugin-mimo/issues",
+  "changelog": "https://github.com/jinmu666666-cmd/ekko-plugin-mimo/blob/main/CHANGELOG.md"
+}

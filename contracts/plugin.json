@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "description": "SDK v1 native CLI agent; no custom RPC/tools/storage. Native session checkpoint only.",
+  "models": {
+    "checkpoint": {
+      "type": "object",
+      "description": "MIMO native session data.",
+      "properties": {
+        "sessionId": {
+          "type": "string",
+          "description": "Native session identifier used by mimo run -s.",
+          "minLength": 1
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  "rpc": {},
+  "tools": {},
+  "commands": {},
+  "actions": {},
+  "events": {},
+  "storage": {},
+  "checkpoints": {
+    "nativeSession": {
+      "description": "SDK schemaVersion 1 checkpoint with native MIMO session id.",
+      "model": "checkpoint",
+      "version": 1,
+      "scope": "agentSession"
+    }
+  }
+}

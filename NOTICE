@@ -1,0 +1,7 @@
+ekko-plugin-mimo 1.2.0
+Independent integration: MIT (LICENSE). No official endorsement.
+Ekko Studio: https://ekkostudio.xyz
+MiMo Code: https://github.com/XiaomiMiMo/MiMo-Code (MIT; Xiaomi Corporation and opencode notices in THIRD_PARTY_LICENSES/MiMo-Code-MIT.txt).
+CLI is an external user-installed executable, not bundled or modified.
+icon.png was extracted from the installed Xiaomi MiMo.exe; Xiaomi branding is used only to identify the integrated product. The integration MIT license does not grant Xiaomi trademark rights or imply that branding is MIT.
+Bundled unmodified Ekko Studio 0.8.34 SDK v1: sdk/LICENSE and sdk/NOTICE.

@@ -1,0 +1,48 @@
+{
+  "name": "ekko-plugin-mimo",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent Ekko Studio integration for XiaomiMiMo/MiMo-Code: native CLI models, JSON streaming and checkpoint resume. Uses existing local credentials; no balance/quota API.",
+  "license": "MIT",
+  "author": {
+    "name": "jinmu666666-cmd",
+    "url": "https://github.com/jinmu666666-cmd"
+  },
+  "homepage": "https://ekkostudio.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jinmu666666-cmd/ekko-plugin-mimo.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "plugin.json",
+    "server.mjs",
+    "lib",
+    "icon.png",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_LICENSES",
+    "CHANGELOG.md",
+    "docs",
+    "sdk",
+    "contracts",
+    "test",
+    "plugin.harness.json",
+    "AGENTS.md",
+    "scripts"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "harness:check": "node scripts/plugin-harness.mjs check",
+    "test": "node --test test/*.test.mjs",
+    "test:live": "node test/smoke.mjs",
+    "prepack": "npm run build && npm test",
+    "release:check": "node scripts/publish.mjs inspect",
+    "release:github": "node scripts/publish.mjs release",
+    "release:ekko": "node scripts/publish.mjs ekko"
+  }
+}
